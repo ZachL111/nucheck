@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,64,88,15,14,8,136,review,developer tools baseline scenario exercises the review path for bounded failure handling
+pressure,76,73,27,23,11,76,review,developer tools pressure scenario exercises the review path for bounded failure handling
+surge,101,94,20,15,13,229,accept,developer tools surge scenario keeps the local fixture within the modeled acceptance band
+degraded,73,55,33,27,7,-12,review,developer tools degraded scenario exercises the review path for bounded failure handling
+recovery,92,105,17,11,12,250,accept,developer tools recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,75,80,22,19,9,107,review,developer tools boundary scenario exercises the review path for bounded failure handling
