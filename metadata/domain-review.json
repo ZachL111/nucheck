@@ -1,0 +1,73 @@
+{
+  "repo": "nucheck",
+  "language": "C#",
+  "category": "Developer tools",
+  "goal": "Scan package metadata for license policy and transitive risk.",
+  "review_model": {
+    "terms": [
+      "change width",
+      "diagnostic quality",
+      "review cost",
+      "safe rewrite"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "change width",
+      "signal": 41,
+      "slack": 43,
+      "drag": 25,
+      "confidence": 52,
+      "score": 102,
+      "lane": "hold"
+    },
+    {
+      "name": "stress",
+      "focus": "diagnostic quality",
+      "signal": 63,
+      "slack": 23,
+      "drag": 22,
+      "confidence": 46,
+      "score": 129,
+      "lane": "watch"
+    },
+    {
+      "name": "edge",
+      "focus": "review cost",
+      "signal": 74,
+      "slack": 37,
+      "drag": 8,
+      "confidence": 70,
+      "score": 231,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "safe rewrite",
+      "signal": 57,
+      "slack": 49,
+      "drag": 27,
+      "confidence": 51,
+      "score": 133,
+      "lane": "watch"
+    },
+    {
+      "name": "stale",
+      "focus": "change width",
+      "signal": 68,
+      "slack": 39,
+      "drag": 10,
+      "confidence": 84,
+      "score": 229,
+      "lane": "ship"
+    }
+  ]
+}

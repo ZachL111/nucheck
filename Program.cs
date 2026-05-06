@@ -3,6 +3,7 @@ using Nucheck;
 if (args.Contains("--test"))
 {
     PolicyTests.Run();
+    DomainReviewTests.Run();
     return;
 }
 
